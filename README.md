@@ -7,7 +7,17 @@ and gene–metabolite pathway integration in a factorial abiotic-stress study in
 > synthetic metadata, and documentation. It does **not** distribute raw FASTQ files, production
 > sample identifiers, client metadata, full peak tables, count matrices, or confidential reports.
 
-![Multi-omics analysis pipeline](docs/figures/multiomics_analysis_pipeline.png)
+## 👥 Research Team
+Bioinformatics team - Horizon Science Communication LLC
+https://www.horizon-sci-comm.us/bioinformatics-services
+
+- Hesham Abdullah, PhD 
+- Abeer Farag, PhD    
+- Ahmed Abdelmaksoud
+- Mai Mohamed Salah
+
+
+![Multi-omics analysis pipeline](hsc-malus-multiomics-github-ready.png)
 
 ## Experimental design represented by the templates
 
