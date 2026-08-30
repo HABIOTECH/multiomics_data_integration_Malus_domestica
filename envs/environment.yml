@@ -1,0 +1,18 @@
+# Conda environment for command-line/runtime dependencies.
+#   conda env create -f envs/environment.yml
+#   conda activate hsc-malus
+#   Rscript envs/install_r_packages.R
+
+name: hsc-malus
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3
+  - fastqc=0.12.1
+  - fastp=0.23.4
+  - hisat2=2.2.1
+  - samtools=1.19
+  - subread=2.0.6          # featureCounts
+  - multiqc=1.21
+  - gffread=0.12.7
