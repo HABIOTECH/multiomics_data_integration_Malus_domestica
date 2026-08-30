@@ -17,6 +17,8 @@ https://www.horizon-sci-comm.us/bioinformatics-services
 - Mai Mohamed Salah
 
 
+**Project Overview**
+
 ![Multi-omics analysis pipeline](hsc-malus-multiomics-github-ready.png)
 
 ## Experimental design represented by the templates
