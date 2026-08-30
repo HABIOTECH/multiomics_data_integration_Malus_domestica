@@ -1,7 +1,5 @@
 # multiomics_data_integration_Malus_domestica
 
-# hsc-malus-multiomics
-
 A code-first reference workflow for RNA-seq preprocessing, untargeted LC-MS metabolomics,
 and gene–metabolite pathway integration in a factorial abiotic-stress study in grafted apple.
 
